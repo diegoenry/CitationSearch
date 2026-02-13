@@ -1,0 +1,11 @@
+httpx>=0.27            # HTTP client for OpenAlex API
+duckdb>=1.0            # Embedded analytical database
+streamlit>=1.38        # Interactive dashboard
+plotly>=5.22           # Interactive charts (used by Streamlit)
+pandas>=2.2            # DataFrames
+numpy>=1.26            # Numerical operations (used in comparisons)
+python-dotenv>=1.0     # .env file support
+tqdm>=4.66             # Progress bars for CLI
+jupyter>=1.0           # Notebook support
+tabulate>=0.9          # Markdown table rendering (pandas .to_markdown())
+openpyxl>=3.1          # Excel export support (cli.py export --format xlsx)
