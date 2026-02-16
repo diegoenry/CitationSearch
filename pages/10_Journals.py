@@ -31,7 +31,7 @@ db = get_db()
 available = [sw.name for sw in ALL_SOFTWARE]
 time_range = time_range_controls(key_prefix="journals")
 impact = impact_filter_controls(key_prefix="journals")
-ch = chart_height_control()
+ch = chart_height_control(default=600)
 cat_palette, seq_palette = color_palette_controls()
 ax = axis_range_controls(key_prefix="journals", x_label="Citations", y_label="Journal")
 

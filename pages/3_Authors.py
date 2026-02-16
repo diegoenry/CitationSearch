@@ -18,7 +18,7 @@ available = [sw.name for sw in ALL_SOFTWARE]
 time_range = time_range_controls(key_prefix="authors")
 impact = impact_filter_controls(key_prefix="authors")
 author_filt = author_filter_controls(key_prefix="authors")
-ch = chart_height_control()
+ch = chart_height_control(default=600)
 cat_palette, seq_palette = color_palette_controls()
 ax = axis_range_controls(key_prefix="authors", x_label="Citing Works", y_label="Author")
 tab1, tab2 = st.tabs(["Top Authors", "Author Overlap"])

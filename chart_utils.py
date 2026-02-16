@@ -34,7 +34,7 @@ SEQUENTIAL_PALETTES = [
 ]
 
 
-def chart_height_control() -> int:
+def chart_height_control(default: int = DEFAULT_CHART_HEIGHT) -> int:
     """Add a chart height slider to the sidebar. Returns the selected height."""
     st.sidebar.markdown("---")
     st.sidebar.markdown("**Chart Settings**")
@@ -42,7 +42,7 @@ def chart_height_control() -> int:
         "Chart height (px)",
         min_value=MIN_CHART_HEIGHT,
         max_value=MAX_CHART_HEIGHT,
-        value=st.session_state.get("chart_height", DEFAULT_CHART_HEIGHT),
+        value=st.session_state.get("chart_height", default),
         step=STEP,
         key="chart_height",
     )
